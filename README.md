@@ -5139,6 +5139,7 @@ Interact with Git repositories and version control platforms. Enables repository
 
 ### 🏢 <a name="workplace-and-productivity"></a>Workplace & Productivity
 
+- [felmarisdev-cloud/docforge-mcp](https://github.com/felmarisdev-cloud/docforge-mcp) 📇 ☁️ - Visual multi-page document & template studio ([DocForge](https://docforge.link)) with 15 MCP tools: create documents and templates from scratch, fill templates, batch-generate up to 50 docs, AI-translate, and issue verifiable QR links.
 - [A1-x-Tech/mcp-google-contacts](https://github.com/A1-x-Tech/mcp-google-contacts) [![A1-x-Tech/mcp-google-contacts MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-contacts/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-contacts) 📇 ☁️ - Google Contacts (People API): search, create, update and delete contacts, and manage contact groups.
 - [A1-x-Tech/mcp-google-docs](https://github.com/A1-x-Tech/mcp-google-docs) [![A1-x-Tech/mcp-google-docs MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-docs/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-docs) 📇 ☁️ - Google Docs API: read documents as text, structure or Markdown, and edit ranges, styles, tables and comments.
 - [A1-x-Tech/mcp-google-forms](https://github.com/A1-x-Tech/mcp-google-forms) [![A1-x-Tech/mcp-google-forms MCP server](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-forms/badges/score.svg)](https://glama.ai/mcp/servers/A1-x-Tech/mcp-google-forms) 📇 ☁️ - Google Forms: create and publish forms, manage questions and read responses.
